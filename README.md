@@ -2,14 +2,28 @@
 
 This repository contains my completed tasks for the Codveda Technology Java Developer Internship.
 
+---
+
 ## ✅ Task 1 - Number Guessing Game
-- A simple Java console game where the user guesses a random number.
+- Console-based number guessing game in Java
 - Features:
-  - Difficulty levels (Easy: 10 attempts, Hard: 5 attempts)
+  - Difficulty levels (Easy = 10 attempts, Hard = 5 attempts)
   - Replay option
   - Input validation
+- Demonstrates loops, conditionals, Random class, and exception handling.
 
-Run with:
-```bash
-javac GuessingGame.java
-java GuessingGame
+---
+
+## ✅ Task 2 - Employee Management System
+- Console-based CRUD system in Java
+- Stores employees in an ArrayList
+- Features:
+  - Add new employee
+  - View all employees
+  - Update employee details
+  - Delete employee by ID
+- Demonstrates OOP, ArrayList, and input handling in Java.
+
+---
+
+📌 More tasks coming soon...
